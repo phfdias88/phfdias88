@@ -20,10 +20,11 @@ Analista de Suporte Sênior em transição de carreira para **Análise de Dados*
 
 ## 📊 Projetos em destaque
 
-- [gmail-automation-bot](https://github.com/phfdias88/gmail-automation-bot) — Automação de e-mails em Python.
-- [precatorio-tracker](https://github.com/phfdias88/precatorio-tracker) — Rastreamento e organização de precatórios.
-- [juris-intelligence](https://github.com/phfdias88/juris-intelligence) — Inteligência aplicada a dados jurídicos.
-- [juditech-frontend](https://github.com/phfdias88/juditech-frontend) — Frontend em TypeScript para aplicação jurídica.
+- [**marenostrum**](https://github.com/phfdias88/marenostrum) — 🛰️ **Projeto principal.** SaaS de inteligência de dados eleitorais: ingestão em escala de dados oficiais (TSE + Censo IBGE 2022 — 8,7M+ registros), agregação censitária ponderada, projeções (método D'Hondt) e relatórios por IA. Full-stack (FastAPI, Next.js, PostgreSQL, Docker).
+- [precatorio-tracker](https://github.com/phfdias88/precatorio-tracker) — Rastreamento de precatórios integrando APIs do judiciário (DataJud, PJe, ComunicaAPI).
+- [juris-intelligence](https://github.com/phfdias88/juris-intelligence) — Inteligência aplicada a dados jurídicos com IA (Google Gemini).
+- [juditech-frontend](https://github.com/phfdias88/juditech-frontend) — Frontend em Next.js + TypeScript para aplicação jurídica.
+- [gmail-automation-bot](https://github.com/phfdias88/gmail-automation-bot) — Automação em Python para processamento de e-mails.
 
 ## 📫 Como me encontrar
 
